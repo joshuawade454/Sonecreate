@@ -218,3 +218,5 @@ function switchTab(tab) {
 
   const activeView = document.getElementById('view-' + tab);
   const activeBtn = document.getElementById('tab-' + tab);
+  <script src="sonecreate.js"></script>
+</body>
